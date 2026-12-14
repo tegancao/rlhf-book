@@ -2,7 +2,7 @@
 
 Personal notes on running and analyzing the RLHF Book code examples.
 
-- Upstream: natolambert/rlhf-book (`upstream`), fork: `origin`, work branch: `explore`
+- Upstream: natolambert/rlhf-book (`upstream`), fork: `origin`, work branch: `tegancao/explore`
 - Experiment folders: `code/<module>/experiments/YYYY-MM-DD-<name>/` (run.sh, config.yaml, notes.md)
 - Code walkthroughs: `notes/<chapter>-walkthrough.md`
 
